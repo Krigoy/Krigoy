@@ -1,5 +1,7 @@
 ## 💫 About Me
 
+🌐 **Portfolio: [krishna-goyal.vercel.app](https://krishna-goyal.vercel.app)** · case studies of my projects: the problem, what I decided and why, what was hard, and what the tests showed.
+
 Hi, I'm **Krishna Goyal** — a **Full-Stack Developer** and recent **Computer Science graduate** (B.Tech CSE, New Horizon College of Engineering, Bengaluru, 2025).
 
 I build web applications end to end: **TypeScript, React and Next.js** on the front end, **Node.js, Express and PostgreSQL** on the back end, and managed services like **Clerk, Convex, Supabase and Stream** for auth, data and real-time features.
