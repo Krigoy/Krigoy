@@ -63,5 +63,4 @@ Python desktop assistant with web, Wikipedia and YouTube search, jokes, a to-do 
 ## 🤝 Open To
 
 - **SDE-1, Full-Stack and Frontend** roles
-- **Internships** in web and product engineering
 - Collaborating on **open-source** web projects
