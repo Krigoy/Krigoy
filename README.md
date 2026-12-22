@@ -2,7 +2,7 @@
 
 🌐 **Portfolio: [krishna-goyal.vercel.app](https://krishna-goyal.vercel.app)** · case studies of my projects: the problem, what I decided and why, what was hard, and what the tests showed.
 
-Hi, I'm **Krishna Goyal** — a **Full-Stack Developer** and recent **Computer Science graduate** (B.Tech CSE, New Horizon College of Engineering, Bengaluru, 2025).
+Hi, I'm **Krishna Goyal** — a **Full-Stack Software Engineer** in Bengaluru, with a B.Tech in Computer Science and Engineering (New Horizon College of Engineering, 2025).
 
 I build web applications end to end: **TypeScript, React and Next.js** on the front end, **Node.js, Express and PostgreSQL** on the back end, and managed services like **Clerk, Convex, Supabase and Stream** for auth, data and real-time features.
 
@@ -12,18 +12,19 @@ I care about **readable code**, **clear documentation** and **getting the securi
 
 ## 💼 Experience
 
-- **Full Stack Development Intern** — Infurnia Technologies
-- **Software Developer Intern** — Optiflux
+- **Software Engineer** — Infurnia Technologies · May 2026 – Present
+- **Software Developer Intern** — Optiflux · Jan 2026 – Apr 2026
+- **Full Stack Development Intern** — Infurnia Technologies · Mar 2025 – Aug 2025
 
 ---
 
 ## 🚀 Featured Projects
 
-**[Cloutcraft](https://github.com/Krigoy/cloutcraft)**<br>
+**[Cloutcraft](https://github.com/Krigoy/cloutcraft)** · [Live](https://cloutcraft.vercel.app)<br>
 Self-hosted creator analytics platform that connects YouTube, Twitch and TikTok, estimates earnings per video/Short/stream as a low-mid-high band, tracks view velocity over time, monitors live Twitch streams in real time, and surfaces deterministic insights plus an AI growth coach (Gemini, Groq, Claude or local Ollama) — all without sending credentials to any third party.<br>
 `Next.js` `TypeScript` `Tailwind CSS` `Gemini API` `YouTube Analytics API` `Twitch Helix` `TikTok API`
 
-**[Beam — Real-time Chat & Video](https://github.com/Krigoy/Telegram-2.0-clone)**<br>
+**[Beam — Real-time Chat & Video](https://github.com/Krigoy/Beam)** · [Live](https://beam-chat.vercel.app)<br>
 Telegram-style messaging app with one-to-one and group chats, threads, and video calls with screen sharing. Clerk handles auth, Convex stores and searches users, and Stream powers chat and video; access tokens are issued server-side for the signed-in user only.<br>
 `Next.js 15` `React 19` `TypeScript` `Tailwind CSS` `shadcn/ui` `Clerk` `Convex` `Stream`
 
